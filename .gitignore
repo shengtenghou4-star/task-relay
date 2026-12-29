@@ -1,0 +1,14 @@
+node_modules/
+.env*
+__pycache__/
+*.log
+.DS_Store
+Thumbs.db
+!/.hf/
+!/.github/
+!/.github/workflows/
+!/.hf/README.md
+!/.hf/build.py
+!/.github/workflows/hf-space.yml
+!/.nojekyll
+!/.gitattributes

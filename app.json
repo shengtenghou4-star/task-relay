@@ -1,0 +1,8 @@
+{
+  "id": "task-relay",
+  "brand": "Task Relay",
+  "accent": "#2360b1",
+  "tag": "DAG  /  JSON",
+  "icon": "↳",
+  "version": "0.1.0-rc.1"
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "patch"
+  },
+  {
+    "id": "test",
+    "needs": [
+      "patch"
+    ],
+    "failOnce": true
+  },
+  {
+    "id": "report",
+    "needs": [
+      "test"
+    ]
+  }
+]
